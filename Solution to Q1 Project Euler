@@ -3,6 +3,7 @@ sum_of_multiples_of_5 = 5*((199*200)//2)
 sum_of_multiples_of_15 = 15*((66*67)//2)
 total = sum_of_multiples_of_3+sum_of_multiples_of_5-sum_of_multiples_of_15
 print(total)
+#Solved 20/12/2026 
 #This works because the sum of every number 1 to n is written as (n(n+1))/2 and thus the sum of 3, 6, 9, 12... is just 1, 2, 3, 4 multiplied by 3 and the same applies to 5 and 15. 
 #The subtraction by 15 is NEEDED because when finding the sum of all multiples 3 and 5, the multiples of 15 overlap twice thus subtracting once makes the list true
 #Finally, as with all other solutions I will try (not always succeed though) in finding a script such that it is O(1) and this script is O(1) (yet in some definitions in arbitrarily large numbers it is O((log n)^2)
